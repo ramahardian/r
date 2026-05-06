@@ -54,7 +54,7 @@ if (!isset($_SESSION['user_id'])) {
                     <!-- Notification Dropdown -->
                     <div id="notification-dropdown" class="absolute right-0 mt-2 w-80 bg-white rounded-xl shadow-lg border border-slate-200 hidden z-50">
                         <div class="p-4 border-b border-slate-200">
-                            <h3 class="font-semibold text-slate-800">Notifikasi</h3>
+                            <h3 class="font-semibold text-slate-800">Notifikasinya</h3>
                         </div>
                         <div id="notification-list" class="max-h-96 overflow-y-auto">
                             <div class="p-4 text-center text-slate-500">
