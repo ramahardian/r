@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# force https
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# redirect root ke login
+RewriteRule ^$ login.php [L]
