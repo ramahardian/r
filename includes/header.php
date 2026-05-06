@@ -16,7 +16,7 @@ if (!isset($_SESSION['user_id'])) {
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
         rel="stylesheet">
-    <script src="../includes/notifications.js"></script>
+    <script src="/koperasi-mbg/includes/notifications.js"></script>
     <style>
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
